@@ -59,6 +59,10 @@
     "packageRules": [
         {
             "description": "Disable minimum release age checks for formulas",
+            "matchFileNames": [
+                "Formula/**",
+                "Casks/**",
+            ],
             "matchManagers": [
                 "homebrew",
                 "custom.regex",
