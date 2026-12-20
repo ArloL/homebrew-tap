@@ -1,8 +1,8 @@
 class RssToMail < Formula
   desc "Something something darkside"
   homepage "https://github.com/ArloL/rss-to-mail"
-  url "https://github.com/ArloL/rss-to-mail/archive/refs/tags/v2612.0.108.tar.gz"
-  sha256 "7eadc316884b3538767f6eb09b9fb7e71899bd49a0d83a1d9d333a0bf2a92b23"
+  url "https://github.com/ArloL/rss-to-mail/archive/refs/tags/v2612.0.113.tar.gz"
+  sha256 "042dfffda5c1e682c48dd5c38938e06869dc6252ad3c3f89372c9632f518f76c"
   license "MIT"
   head "https://github.com/ArloL/rss-to-mail.git", branch: "main"
 
