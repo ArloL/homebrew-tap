@@ -1,8 +1,8 @@
 class MenubarScripts < Formula
   desc "Something something darkside"
   homepage "https://github.com/ArloL/menubar-scripts"
-  url "https://github.com/ArloL/menubar-scripts/archive/refs/tags/v2612.0.106.tar.gz"
-  sha256 "74382b1106048aad85f08ed239a42d1d13a32aa5a05074d5660b083bb7f700e5"
+  url "https://github.com/ArloL/menubar-scripts/archive/refs/tags/v2612.0.110.tar.gz"
+  sha256 "9f71bd72b52f429f75bff8cb0cf82f0a02f48004e120693fb5ed184f776673f0"
   license "MIT"
   head "https://github.com/ArloL/menubar-scripts.git", branch: "main"
 
