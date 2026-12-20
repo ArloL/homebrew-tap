@@ -1,8 +1,8 @@
 class Drifty < Formula
   desc "Something something darkside"
   homepage "https://github.com/ArloL/drifty"
-  url "https://github.com/ArloL/drifty/releases/download/v2612.0.126/drifty-macos-arm64.tar.gz"
-  sha256 "1a06b7ec25e3e5e54299186601908be2c01bd5bc568c4d4e36bd9e929adbfefc"
+  url "https://github.com/ArloL/drifty/releases/download/v2612.0.129/drifty-macos-arm64.tar.gz"
+  sha256 "031b3d3350ec0dde0a23f0f0f61390da9753055317b823bccbcbfd80400e5c96"
   license "MIT"
 
   head do
