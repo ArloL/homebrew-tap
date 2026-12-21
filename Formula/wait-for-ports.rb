@@ -1,8 +1,8 @@
 class WaitForPorts < Formula
   desc "Something something darkside"
   homepage "https://github.com/ArloL/wait-for-ports"
-  url "https://github.com/ArloL/wait-for-ports/releases/download/v2612.0.119/wait-for-ports-macos-arm64.tar.gz"
-  sha256 "43dd61e7975f23ba41b88114f8f644a5c84793db5e478ca9d3e82e1eebd25f1b"
+  url "https://github.com/ArloL/wait-for-ports/releases/download/v2612.0.121/wait-for-ports-macos-arm64.tar.gz"
+  sha256 "cedfd5d52e5f66f7976f8f323924ff3ddd9d5610bfe93ce4fb3a246aa9ef7000"
   license "MIT"
 
   head do
