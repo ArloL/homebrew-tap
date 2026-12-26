@@ -1,8 +1,8 @@
 class Newlinechecker < Formula
   desc "Something something darkside"
   homepage "https://github.com/ArloL/newlinechecker"
-  url "https://github.com/ArloL/newlinechecker/releases/download/v2612.0.131/newlinechecker-macos-arm64.tar.gz"
-  sha256 "6455c507f94422832bc1c079d7e3b96ede752ec5be1261a7f6b3e6eccd39d774"
+  url "https://github.com/ArloL/newlinechecker/releases/download/v2612.0.136/newlinechecker-macos-arm64.tar.gz"
+  sha256 "92bd95c1a7f0ff68aa59f737cec6d9e37ccf27a4c012298c6d0ad9c3f5d335ee"
   license "MIT"
 
   head do
