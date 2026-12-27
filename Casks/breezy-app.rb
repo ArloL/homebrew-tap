@@ -1,6 +1,6 @@
 cask "breezy-app" do
-  version "2612.0.333"
-  sha256 "01fef167bbe98755ecb4376f9b156ccc4f25d694e7715ceb31857b2933696905"
+  version "2612.0.353"
+  sha256 "0b41bedf72930de26d98caba1f482befcbf8694a1f4426322a6da85f6ff1ca20"
 
   url "https://github.com/ArloL/breezy/releases/download/v#{version}/breezy-macos.zip"
   name "Breezy"
