@@ -1,8 +1,8 @@
 class GitDoraLeadTimeCalculator < Formula
   desc "Something something darkside"
   homepage "https://github.com/ArloL/git-dora-lead-time-calculator"
-  url "https://github.com/ArloL/git-dora-lead-time-calculator/releases/download/v2612.0.135/git-dora-lead-time-calculator-macos-arm64.tar.gz"
-  sha256 "e5b6914d1a94ecfac6baeac363a53099e60306a07acd21990bd2e48bc895a2e2"
+  url "https://github.com/ArloL/git-dora-lead-time-calculator/releases/download/v2701.0.105/git-dora-lead-time-calculator-macos-arm64.tar.gz"
+  sha256 "94d949d9657d825dba02fa5f292dec28294879de4804868ec13049ac69a1a6e8"
   license "MIT"
 
   head do
