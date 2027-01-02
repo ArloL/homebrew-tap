@@ -1,8 +1,8 @@
 class Chorito < Formula
   desc "Something something darkside"
   homepage "https://github.com/ArloL/chorito"
-  url "https://github.com/ArloL/chorito/releases/download/v2612.0.155/chorito-macos-arm64.tar.gz"
-  sha256 "7626e8e935c0e4435c9ceef78b5d1f1043c50d52358d48002defedaa81bf17a9"
+  url "https://github.com/ArloL/chorito/releases/download/v2701.0.109/chorito-macos-arm64.tar.gz"
+  sha256 "afee439ab96c170a97c7a830c1a39a26a769d205e7002361bb15bfb9f338162b"
   license "MIT"
 
   head do
